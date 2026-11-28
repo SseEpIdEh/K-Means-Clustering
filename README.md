@@ -1,7 +1,8 @@
-# K-Means-Clustering 
+# K-Means Clustering
 
-first you should spend time to learn the concept of KNN with the folder **K Means clustering with python**
+Course practice notebooks from my 2023 self-study.
 
-then try to go through the project that I explian step by step. The folder with this name **K means clustering project-solutions**
+- Clustered synthetic data into 4 groups and compared the clusters with the true labels.
+- Clustered 777 U.S. colleges into two groups without labels, then compared them with the real private/public label. The match was poor, which shows the limits of using clustering as a classifier.
 
-please take a look at inside the folders.
+**Tools:** Python, pandas, Seaborn, scikit-learn
